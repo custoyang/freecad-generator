@@ -1,0 +1,1616 @@
+{
+  "dataset_name": "freecad-mechanical-brackets",
+  "generated_at_utc": "2026-03-13T04:46:12+00:00",
+  "count": 100,
+  "seed": 42,
+  "summary": {
+    "families": [
+      "mechanical_bracket"
+    ],
+    "volume_min": 6180.721856,
+    "volume_max": 104321.189796,
+    "volume_mean": 35155.988052
+  },
+  "parts": [
+    {
+      "width": 91.154,
+      "height": 21.501,
+      "thickness": 6.75,
+      "hole_diameter": 4.893,
+      "hole_spacing": 58.33,
+      "fillet_radius": 1.98,
+      "family": "mechanical_bracket",
+      "id": "part_0000",
+      "artifacts": {
+        "step": "dataset/step/part_0000.step",
+        "stl": "dataset/stl/part_0000.stl",
+        "thumbnail": "dataset/thumbnails/part_0000.png"
+      },
+      "volume": 12584.053339
+    },
+    {
+      "width": 111.374,
+      "height": 25.216,
+      "thickness": 8.219,
+      "hole_diameter": 4.142,
+      "hole_spacing": 33.742,
+      "fillet_radius": 1.84,
+      "family": "mechanical_bracket",
+      "id": "part_0001",
+      "artifacts": {
+        "step": "dataset/step/part_0001.step",
+        "stl": "dataset/stl/part_0001.stl",
+        "thumbnail": "dataset/thumbnails/part_0001.png"
+      },
+      "volume": 22448.298234
+    },
+    {
+      "width": 57.635,
+      "height": 55.356,
+      "thickness": 12.094,
+      "hole_diameter": 4.057,
+      "hole_spacing": 27.178,
+      "fillet_radius": 3.642,
+      "family": "mechanical_bracket",
+      "id": "part_0002",
+      "artifacts": {
+        "step": "dataset/step/part_0002.step",
+        "stl": "dataset/stl/part_0002.stl",
+        "thumbnail": "dataset/thumbnails/part_0002.png"
+      },
+      "volume": 36913.009597
+    },
+    {
+      "width": 66.928,
+      "height": 25.565,
+      "thickness": 4.967,
+      "hole_diameter": 12.106,
+      "hole_spacing": 33.82,
+      "fillet_radius": 1.94,
+      "family": "mechanical_bracket",
+      "id": "part_0003",
+      "artifacts": {
+        "step": "dataset/step/part_0003.step",
+        "stl": "dataset/stl/part_0003.stl",
+        "thumbnail": "dataset/thumbnails/part_0003.png"
+      },
+      "volume": 7050.076931
+    },
+    {
+      "width": 98.379,
+      "height": 52.174,
+      "thickness": 13.731,
+      "hole_diameter": 9.299,
+      "hole_spacing": 42.078,
+      "fillet_radius": 4.232,
+      "family": "mechanical_bracket",
+      "id": "part_0004",
+      "artifacts": {
+        "step": "dataset/step/part_0004.step",
+        "stl": "dataset/stl/part_0004.stl",
+        "thumbnail": "dataset/thumbnails/part_0004.png"
+      },
+      "volume": 66189.582242
+    },
+    {
+      "width": 89.482,
+      "height": 71.702,
+      "thickness": 9.774,
+      "hole_diameter": 13.864,
+      "hole_spacing": 23.431,
+      "fillet_radius": 1.454,
+      "family": "mechanical_bracket",
+      "id": "part_0005",
+      "artifacts": {
+        "step": "dataset/step/part_0005.step",
+        "stl": "dataset/stl/part_0005.stl",
+        "thumbnail": "dataset/thumbnails/part_0005.png"
+      },
+      "volume": 59453.225072
+    },
+    {
+      "width": 63.151,
+      "height": 24.788,
+      "thickness": 6.328,
+      "hole_diameter": 4.821,
+      "hole_spacing": 25.693,
+      "fillet_radius": 2.066,
+      "family": "mechanical_bracket",
+      "id": "part_0006",
+      "artifacts": {
+        "step": "dataset/step/part_0006.step",
+        "stl": "dataset/stl/part_0006.stl",
+        "thumbnail": "dataset/thumbnails/part_0006.png"
+      },
+      "volume": 9341.159757
+    },
+    {
+      "width": 69.187,
+      "height": 42.211,
+      "thickness": 6.095,
+      "hole_diameter": 7.738,
+      "hole_spacing": 47.279,
+      "fillet_radius": 2.021,
+      "family": "mechanical_bracket",
+      "id": "part_0007",
+      "artifacts": {
+        "step": "dataset/step/part_0007.step",
+        "stl": "dataset/stl/part_0007.stl",
+        "thumbnail": "dataset/thumbnails/part_0007.png"
+      },
+      "volume": 16826.009566
+    },
+    {
+      "width": 88.73,
+      "height": 30.268,
+      "thickness": 11.291,
+      "hole_diameter": 4.602,
+      "hole_spacing": 34.524,
+      "fillet_radius": 3.749,
+      "family": "mechanical_bracket",
+      "id": "part_0008",
+      "artifacts": {
+        "step": "dataset/step/part_0008.step",
+        "stl": "dataset/stl/part_0008.stl",
+        "thumbnail": "dataset/thumbnails/part_0008.png"
+      },
+      "volume": 28447.032922
+    },
+    {
+      "width": 91.2,
+      "height": 53.417,
+      "thickness": 10.846,
+      "hole_diameter": 15.8,
+      "hole_spacing": 47.008,
+      "fillet_radius": 1.531,
+      "family": "mechanical_bracket",
+      "id": "part_0009",
+      "artifacts": {
+        "step": "dataset/step/part_0009.step",
+        "stl": "dataset/stl/part_0009.stl",
+        "thumbnail": "dataset/thumbnails/part_0009.png"
+      },
+      "volume": 48276.625371
+    },
+    {
+      "width": 42.568,
+      "height": 38.927,
+      "thickness": 6.677,
+      "hole_diameter": 5.394,
+      "hole_spacing": 23.487,
+      "fillet_radius": 2.812,
+      "family": "mechanical_bracket",
+      "id": "part_0010",
+      "artifacts": {
+        "step": "dataset/step/part_0010.step",
+        "stl": "dataset/stl/part_0010.stl",
+        "thumbnail": "dataset/thumbnails/part_0010.png"
+      },
+      "volume": 10190.220945
+    },
+    {
+      "width": 65.174,
+      "height": 59.326,
+      "thickness": 7.956,
+      "hole_diameter": 16.804,
+      "hole_spacing": 28.316,
+      "fillet_radius": 1.368,
+      "family": "mechanical_bracket",
+      "id": "part_0011",
+      "artifacts": {
+        "step": "dataset/step/part_0011.step",
+        "stl": "dataset/stl/part_0011.stl",
+        "thumbnail": "dataset/thumbnails/part_0011.png"
+      },
+      "volume": 27023.715411
+    },
+    {
+      "width": 59.73,
+      "height": 53.682,
+      "thickness": 6.627,
+      "hole_diameter": 12.184,
+      "hole_spacing": 32.85,
+      "fillet_radius": 1.544,
+      "family": "mechanical_bracket",
+      "id": "part_0012",
+      "artifacts": {
+        "step": "dataset/step/part_0012.step",
+        "stl": "dataset/stl/part_0012.stl",
+        "thumbnail": "dataset/thumbnails/part_0012.png"
+      },
+      "volume": 19462.953628
+    },
+    {
+      "width": 57.546,
+      "height": 79.852,
+      "thickness": 9.095,
+      "hole_diameter": 5.062,
+      "hole_spacing": 18.768,
+      "fillet_radius": 0.922,
+      "family": "mechanical_bracket",
+      "id": "part_0013",
+      "artifacts": {
+        "step": "dataset/step/part_0013.step",
+        "stl": "dataset/stl/part_0013.stl",
+        "thumbnail": "dataset/thumbnails/part_0013.png"
+      },
+      "volume": 41321.087967
+    },
+    {
+      "width": 90.196,
+      "height": 67.525,
+      "thickness": 8.222,
+      "hole_diameter": 4.889,
+      "hole_spacing": 37.41,
+      "fillet_radius": 3.898,
+      "family": "mechanical_bracket",
+      "id": "part_0014",
+      "artifacts": {
+        "step": "dataset/step/part_0014.step",
+        "stl": "dataset/stl/part_0014.stl",
+        "thumbnail": "dataset/thumbnails/part_0014.png"
+      },
+      "volume": 47682.193605
+    },
+    {
+      "width": 82.329,
+      "height": 78.265,
+      "thickness": 12.608,
+      "hole_diameter": 4.161,
+      "hole_spacing": 43.191,
+      "fillet_radius": 3.568,
+      "family": "mechanical_bracket",
+      "id": "part_0015",
+      "artifacts": {
+        "step": "dataset/step/part_0015.step",
+        "stl": "dataset/stl/part_0015.stl",
+        "thumbnail": "dataset/thumbnails/part_0015.png"
+      },
+      "volume": 79064.560093
+    },
+    {
+      "width": 82.958,
+      "height": 36.01,
+      "thickness": 10.41,
+      "hole_diameter": 5.248,
+      "hole_spacing": 34.908,
+      "fillet_radius": 2.315,
+      "family": "mechanical_bracket",
+      "id": "part_0016",
+      "artifacts": {
+        "step": "dataset/step/part_0016.step",
+        "stl": "dataset/stl/part_0016.stl",
+        "thumbnail": "dataset/thumbnails/part_0016.png"
+      },
+      "volume": 30069.042661
+    },
+    {
+      "width": 116.305,
+      "height": 72.551,
+      "thickness": 6.634,
+      "hole_diameter": 11.008,
+      "hole_spacing": 31.691,
+      "fillet_radius": 2.888,
+      "family": "mechanical_bracket",
+      "id": "part_0017",
+      "artifacts": {
+        "step": "dataset/step/part_0017.step",
+        "stl": "dataset/stl/part_0017.stl",
+        "thumbnail": "dataset/thumbnails/part_0017.png"
+      },
+      "volume": 53347.881025
+    },
+    {
+      "width": 109.641,
+      "height": 37.907,
+      "thickness": 10.389,
+      "hole_diameter": 11.994,
+      "hole_spacing": 28.687,
+      "fillet_radius": 3.732,
+      "family": "mechanical_bracket",
+      "id": "part_0018",
+      "artifacts": {
+        "step": "dataset/step/part_0018.step",
+        "stl": "dataset/stl/part_0018.stl",
+        "thumbnail": "dataset/thumbnails/part_0018.png"
+      },
+      "volume": 39012.130411
+    },
+    {
+      "width": 83.15,
+      "height": 66.718,
+      "thickness": 9.304,
+      "hole_diameter": 4.008,
+      "hole_spacing": 31.788,
+      "fillet_radius": 0.577,
+      "family": "mechanical_bracket",
+      "id": "part_0019",
+      "artifacts": {
+        "step": "dataset/step/part_0019.step",
+        "stl": "dataset/stl/part_0019.stl",
+        "thumbnail": "dataset/thumbnails/part_0019.png"
+      },
+      "volume": 51334.882625
+    },
+    {
+      "width": 114.328,
+      "height": 72.723,
+      "thickness": 12.317,
+      "hole_diameter": 8.305,
+      "hole_spacing": 21.672,
+      "fillet_radius": 4.451,
+      "family": "mechanical_bracket",
+      "id": "part_0020",
+      "artifacts": {
+        "step": "dataset/step/part_0020.step",
+        "stl": "dataset/stl/part_0020.stl",
+        "thumbnail": "dataset/thumbnails/part_0020.png"
+      },
+      "volume": 97800.06339
+    },
+    {
+      "width": 115.756,
+      "height": 25.139,
+      "thickness": 8.86,
+      "hole_diameter": 4.237,
+      "hole_spacing": 72.763,
+      "fillet_radius": 2.524,
+      "family": "mechanical_bracket",
+      "id": "part_0021",
+      "artifacts": {
+        "step": "dataset/step/part_0021.step",
+        "stl": "dataset/stl/part_0021.stl",
+        "thumbnail": "dataset/thumbnails/part_0021.png"
+      },
+      "volume": 24735.258626
+    },
+    {
+      "width": 50.271,
+      "height": 48.517,
+      "thickness": 9.498,
+      "hole_diameter": 6.024,
+      "hole_spacing": 24.326,
+      "fillet_radius": 2.213,
+      "family": "mechanical_bracket",
+      "id": "part_0022",
+      "artifacts": {
+        "step": "dataset/step/part_0022.step",
+        "stl": "dataset/stl/part_0022.stl",
+        "thumbnail": "dataset/thumbnails/part_0022.png"
+      },
+      "volume": 22183.486264
+    },
+    {
+      "width": 56.944,
+      "height": 52.358,
+      "thickness": 11.299,
+      "hole_diameter": 5.845,
+      "hole_spacing": 21.273,
+      "fillet_radius": 4.978,
+      "family": "mechanical_bracket",
+      "id": "part_0023",
+      "artifacts": {
+        "step": "dataset/step/part_0023.step",
+        "stl": "dataset/stl/part_0023.stl",
+        "thumbnail": "dataset/thumbnails/part_0023.png"
+      },
+      "volume": 30681.12645
+    },
+    {
+      "width": 91.99,
+      "height": 46.286,
+      "thickness": 9.176,
+      "hole_diameter": 5.694,
+      "hole_spacing": 29.222,
+      "fillet_radius": 1.814,
+      "family": "mechanical_bracket",
+      "id": "part_0024",
+      "artifacts": {
+        "step": "dataset/step/part_0024.step",
+        "stl": "dataset/stl/part_0024.stl",
+        "thumbnail": "dataset/thumbnails/part_0024.png"
+      },
+      "volume": 38194.200913
+    },
+    {
+      "width": 87.065,
+      "height": 33.807,
+      "thickness": 6.202,
+      "hole_diameter": 4.994,
+      "hole_spacing": 50.607,
+      "fillet_radius": 1.05,
+      "family": "mechanical_bracket",
+      "id": "part_0025",
+      "artifacts": {
+        "step": "dataset/step/part_0025.step",
+        "stl": "dataset/stl/part_0025.stl",
+        "thumbnail": "dataset/thumbnails/part_0025.png"
+      },
+      "volume": 17893.327285
+    },
+    {
+      "width": 112.434,
+      "height": 71.578,
+      "thickness": 4.709,
+      "hole_diameter": 7.332,
+      "hole_spacing": 66.166,
+      "fillet_radius": 0.854,
+      "family": "mechanical_bracket",
+      "id": "part_0026",
+      "artifacts": {
+        "step": "dataset/step/part_0026.step",
+        "stl": "dataset/stl/part_0026.stl",
+        "thumbnail": "dataset/thumbnails/part_0026.png"
+      },
+      "volume": 37382.136386
+    },
+    {
+      "width": 50.585,
+      "height": 76.131,
+      "thickness": 9.71,
+      "hole_diameter": 7.584,
+      "hole_spacing": 22.378,
+      "fillet_radius": 3.855,
+      "family": "mechanical_bracket",
+      "id": "part_0027",
+      "artifacts": {
+        "step": "dataset/step/part_0027.step",
+        "stl": "dataset/stl/part_0027.stl",
+        "thumbnail": "dataset/thumbnails/part_0027.png"
+      },
+      "volume": 34853.138976
+    },
+    {
+      "width": 55.233,
+      "height": 25.816,
+      "thickness": 8.311,
+      "hole_diameter": 6.2,
+      "hole_spacing": 24.73,
+      "fillet_radius": 2.488,
+      "family": "mechanical_bracket",
+      "id": "part_0028",
+      "artifacts": {
+        "step": "dataset/step/part_0028.step",
+        "stl": "dataset/stl/part_0028.stl",
+        "thumbnail": "dataset/thumbnails/part_0028.png"
+      },
+      "volume": 10894.581044
+    },
+    {
+      "width": 93.869,
+      "height": 79.05,
+      "thickness": 4.984,
+      "hole_diameter": 9.637,
+      "hole_spacing": 36.401,
+      "fillet_radius": 2.044,
+      "family": "mechanical_bracket",
+      "id": "part_0029",
+      "artifacts": {
+        "step": "dataset/step/part_0029.step",
+        "stl": "dataset/stl/part_0029.stl",
+        "thumbnail": "dataset/thumbnails/part_0029.png"
+      },
+      "volume": 35629.328201
+    },
+    {
+      "width": 59.893,
+      "height": 31.413,
+      "thickness": 8.486,
+      "hole_diameter": 8.405,
+      "hole_spacing": 22.6,
+      "fillet_radius": 1.356,
+      "family": "mechanical_bracket",
+      "id": "part_0030",
+      "artifacts": {
+        "step": "dataset/step/part_0030.step",
+        "stl": "dataset/stl/part_0030.stl",
+        "thumbnail": "dataset/thumbnails/part_0030.png"
+      },
+      "volume": 14869.879872
+    },
+    {
+      "width": 113.861,
+      "height": 46.588,
+      "thickness": 12.613,
+      "hole_diameter": 11.705,
+      "hole_spacing": 22.599,
+      "fillet_radius": 4.997,
+      "family": "mechanical_bracket",
+      "id": "part_0031",
+      "artifacts": {
+        "step": "dataset/step/part_0031.step",
+        "stl": "dataset/stl/part_0031.stl",
+        "thumbnail": "dataset/thumbnails/part_0031.png"
+      },
+      "volume": 60649.539046
+    },
+    {
+      "width": 106.882,
+      "height": 78.14,
+      "thickness": 13.264,
+      "hole_diameter": 15.882,
+      "hole_spacing": 30.633,
+      "fillet_radius": 2.685,
+      "family": "mechanical_bracket",
+      "id": "part_0032",
+      "artifacts": {
+        "step": "dataset/step/part_0032.step",
+        "stl": "dataset/stl/part_0032.stl",
+        "thumbnail": "dataset/thumbnails/part_0032.png"
+      },
+      "volume": 104321.189796
+    },
+    {
+      "width": 57.1,
+      "height": 44.062,
+      "thickness": 4.586,
+      "hole_diameter": 9.306,
+      "hole_spacing": 35.533,
+      "fillet_radius": 0.923,
+      "family": "mechanical_bracket",
+      "id": "part_0033",
+      "artifacts": {
+        "step": "dataset/step/part_0033.step",
+        "stl": "dataset/stl/part_0033.stl",
+        "thumbnail": "dataset/thumbnails/part_0033.png"
+      },
+      "volume": 10837.971326
+    },
+    {
+      "width": 102.726,
+      "height": 47.301,
+      "thickness": 8.23,
+      "hole_diameter": 17.402,
+      "hole_spacing": 68.664,
+      "fillet_radius": 2.398,
+      "family": "mechanical_bracket",
+      "id": "part_0034",
+      "artifacts": {
+        "step": "dataset/step/part_0034.step",
+        "stl": "dataset/stl/part_0034.stl",
+        "thumbnail": "dataset/thumbnails/part_0034.png"
+      },
+      "volume": 35312.324578
+    },
+    {
+      "width": 97.473,
+      "height": 29.288,
+      "thickness": 6.967,
+      "hole_diameter": 14.998,
+      "hole_spacing": 49.375,
+      "fillet_radius": 2.009,
+      "family": "mechanical_bracket",
+      "id": "part_0035",
+      "artifacts": {
+        "step": "dataset/step/part_0035.step",
+        "stl": "dataset/stl/part_0035.stl",
+        "thumbnail": "dataset/thumbnails/part_0035.png"
+      },
+      "volume": 16975.176975
+    },
+    {
+      "width": 80.228,
+      "height": 71.163,
+      "thickness": 5.574,
+      "hole_diameter": 17.451,
+      "hole_spacing": 27.48,
+      "fillet_radius": 0.888,
+      "family": "mechanical_bracket",
+      "id": "part_0036",
+      "artifacts": {
+        "step": "dataset/step/part_0036.step",
+        "stl": "dataset/stl/part_0036.stl",
+        "thumbnail": "dataset/thumbnails/part_0036.png"
+      },
+      "volume": 29051.720075
+    },
+    {
+      "width": 87.603,
+      "height": 60.513,
+      "thickness": 6.352,
+      "hole_diameter": 5.678,
+      "hole_spacing": 63.601,
+      "fillet_radius": 1.11,
+      "family": "mechanical_bracket",
+      "id": "part_0037",
+      "artifacts": {
+        "step": "dataset/step/part_0037.step",
+        "stl": "dataset/stl/part_0037.stl",
+        "thumbnail": "dataset/thumbnails/part_0037.png"
+      },
+      "volume": 33189.498027
+    },
+    {
+      "width": 87.562,
+      "height": 57.163,
+      "thickness": 8.192,
+      "hole_diameter": 12.171,
+      "hole_spacing": 40.473,
+      "fillet_radius": 3.674,
+      "family": "mechanical_bracket",
+      "id": "part_0038",
+      "artifacts": {
+        "step": "dataset/step/part_0038.step",
+        "stl": "dataset/stl/part_0038.stl",
+        "thumbnail": "dataset/thumbnails/part_0038.png"
+      },
+      "volume": 37391.862548
+    },
+    {
+      "width": 56.341,
+      "height": 62.972,
+      "thickness": 6.387,
+      "hole_diameter": 9.455,
+      "hole_spacing": 28.822,
+      "fillet_radius": 1.248,
+      "family": "mechanical_bracket",
+      "id": "part_0039",
+      "artifacts": {
+        "step": "dataset/step/part_0039.step",
+        "stl": "dataset/stl/part_0039.stl",
+        "thumbnail": "dataset/thumbnails/part_0039.png"
+      },
+      "volume": 21598.126389
+    },
+    {
+      "width": 65.294,
+      "height": 65.112,
+      "thickness": 4.725,
+      "hole_diameter": 10.416,
+      "hole_spacing": 42.84,
+      "fillet_radius": 2.156,
+      "family": "mechanical_bracket",
+      "id": "part_0040",
+      "artifacts": {
+        "step": "dataset/step/part_0040.step",
+        "stl": "dataset/stl/part_0040.stl",
+        "thumbnail": "dataset/thumbnails/part_0040.png"
+      },
+      "volume": 18756.962965
+    },
+    {
+      "width": 45.861,
+      "height": 32.789,
+      "thickness": 6.652,
+      "hole_diameter": 11.726,
+      "hole_spacing": 20.699,
+      "fillet_radius": 2.809,
+      "family": "mechanical_bracket",
+      "id": "part_0041",
+      "artifacts": {
+        "step": "dataset/step/part_0041.step",
+        "stl": "dataset/stl/part_0041.stl",
+        "thumbnail": "dataset/thumbnails/part_0041.png"
+      },
+      "volume": 8018.046624
+    },
+    {
+      "width": 69.562,
+      "height": 29.465,
+      "thickness": 12.337,
+      "hole_diameter": 4.556,
+      "hole_spacing": 31.66,
+      "fillet_radius": 3.642,
+      "family": "mechanical_bracket",
+      "id": "part_0042",
+      "artifacts": {
+        "step": "dataset/step/part_0042.step",
+        "stl": "dataset/stl/part_0042.stl",
+        "thumbnail": "dataset/thumbnails/part_0042.png"
+      },
+      "volume": 23680.910463
+    },
+    {
+      "width": 63.95,
+      "height": 59.803,
+      "thickness": 13.389,
+      "hole_diameter": 5.422,
+      "hole_spacing": 19.587,
+      "fillet_radius": 0.982,
+      "family": "mechanical_bracket",
+      "id": "part_0043",
+      "artifacts": {
+        "step": "dataset/step/part_0043.step",
+        "stl": "dataset/stl/part_0043.stl",
+        "thumbnail": "dataset/thumbnails/part_0043.png"
+      },
+      "volume": 50474.37816
+    },
+    {
+      "width": 84.258,
+      "height": 36.341,
+      "thickness": 10.048,
+      "hole_diameter": 12.787,
+      "hole_spacing": 27.014,
+      "fillet_radius": 3.064,
+      "family": "mechanical_bracket",
+      "id": "part_0044",
+      "artifacts": {
+        "step": "dataset/step/part_0044.step",
+        "stl": "dataset/stl/part_0044.stl",
+        "thumbnail": "dataset/thumbnails/part_0044.png"
+      },
+      "volume": 27172.144645
+    },
+    {
+      "width": 61.119,
+      "height": 49.312,
+      "thickness": 13.053,
+      "hole_diameter": 12.043,
+      "hole_spacing": 20.313,
+      "fillet_radius": 2.406,
+      "family": "mechanical_bracket",
+      "id": "part_0045",
+      "artifacts": {
+        "step": "dataset/step/part_0045.step",
+        "stl": "dataset/stl/part_0045.stl",
+        "thumbnail": "dataset/thumbnails/part_0045.png"
+      },
+      "volume": 35771.76033
+    },
+    {
+      "width": 90.969,
+      "height": 35.717,
+      "thickness": 11.412,
+      "hole_diameter": 8.906,
+      "hole_spacing": 35.637,
+      "fillet_radius": 0.538,
+      "family": "mechanical_bracket",
+      "id": "part_0046",
+      "artifacts": {
+        "step": "dataset/step/part_0046.step",
+        "stl": "dataset/stl/part_0046.stl",
+        "thumbnail": "dataset/thumbnails/part_0046.png"
+      },
+      "volume": 35623.251823
+    },
+    {
+      "width": 106.768,
+      "height": 54.951,
+      "thickness": 5.481,
+      "hole_diameter": 5.784,
+      "hole_spacing": 39.881,
+      "fillet_radius": 2.334,
+      "family": "mechanical_bracket",
+      "id": "part_0047",
+      "artifacts": {
+        "step": "dataset/step/part_0047.step",
+        "stl": "dataset/stl/part_0047.stl",
+        "thumbnail": "dataset/thumbnails/part_0047.png"
+      },
+      "volume": 31104.207333
+    },
+    {
+      "width": 103.69,
+      "height": 71.642,
+      "thickness": 12.989,
+      "hole_diameter": 6.941,
+      "hole_spacing": 31.168,
+      "fillet_radius": 0.963,
+      "family": "mechanical_bracket",
+      "id": "part_0048",
+      "artifacts": {
+        "step": "dataset/step/part_0048.step",
+        "stl": "dataset/stl/part_0048.stl",
+        "thumbnail": "dataset/thumbnails/part_0048.png"
+      },
+      "volume": 95357.865034
+    },
+    {
+      "width": 102.409,
+      "height": 73.048,
+      "thickness": 8.064,
+      "hole_diameter": 12.689,
+      "hole_spacing": 28.866,
+      "fillet_radius": 3.598,
+      "family": "mechanical_bracket",
+      "id": "part_0049",
+      "artifacts": {
+        "step": "dataset/step/part_0049.step",
+        "stl": "dataset/stl/part_0049.stl",
+        "thumbnail": "dataset/thumbnails/part_0049.png"
+      },
+      "volume": 56308.427028
+    },
+    {
+      "width": 109.168,
+      "height": 78.572,
+      "thickness": 12.108,
+      "hole_diameter": 16.34,
+      "hole_spacing": 25.437,
+      "fillet_radius": 3.815,
+      "family": "mechanical_bracket",
+      "id": "part_0050",
+      "artifacts": {
+        "step": "dataset/step/part_0050.step",
+        "stl": "dataset/stl/part_0050.stl",
+        "thumbnail": "dataset/thumbnails/part_0050.png"
+      },
+      "volume": 96356.477527
+    },
+    {
+      "width": 66.575,
+      "height": 75.849,
+      "thickness": 12.022,
+      "hole_diameter": 15.462,
+      "hole_spacing": 26.386,
+      "fillet_radius": 1.701,
+      "family": "mechanical_bracket",
+      "id": "part_0051",
+      "artifacts": {
+        "step": "dataset/step/part_0051.step",
+        "stl": "dataset/stl/part_0051.stl",
+        "thumbnail": "dataset/thumbnails/part_0051.png"
+      },
+      "volume": 55815.159471
+    },
+    {
+      "width": 108.687,
+      "height": 33.346,
+      "thickness": 12.166,
+      "hole_diameter": 6.308,
+      "hole_spacing": 36.326,
+      "fillet_radius": 3.418,
+      "family": "mechanical_bracket",
+      "id": "part_0052",
+      "artifacts": {
+        "step": "dataset/step/part_0052.step",
+        "stl": "dataset/stl/part_0052.stl",
+        "thumbnail": "dataset/thumbnails/part_0052.png"
+      },
+      "volume": 41839.622148
+    },
+    {
+      "width": 58.208,
+      "height": 21.42,
+      "thickness": 5.931,
+      "hole_diameter": 5.779,
+      "hole_spacing": 37.386,
+      "fillet_radius": 2.605,
+      "family": "mechanical_bracket",
+      "id": "part_0053",
+      "artifacts": {
+        "step": "dataset/step/part_0053.step",
+        "stl": "dataset/stl/part_0053.stl",
+        "thumbnail": "dataset/thumbnails/part_0053.png"
+      },
+      "volume": 6609.002208
+    },
+    {
+      "width": 62.33,
+      "height": 58.489,
+      "thickness": 7.997,
+      "hole_diameter": 17.736,
+      "hole_spacing": 27.272,
+      "fillet_radius": 3.598,
+      "family": "mechanical_bracket",
+      "id": "part_0054",
+      "artifacts": {
+        "step": "dataset/step/part_0054.step",
+        "stl": "dataset/stl/part_0054.stl",
+        "thumbnail": "dataset/thumbnails/part_0054.png"
+      },
+      "volume": 23833.449688
+    },
+    {
+      "width": 49.227,
+      "height": 78.224,
+      "thickness": 5.786,
+      "hole_diameter": 14.216,
+      "hole_spacing": 22.427,
+      "fillet_radius": 0.738,
+      "family": "mechanical_bracket",
+      "id": "part_0055",
+      "artifacts": {
+        "step": "dataset/step/part_0055.step",
+        "stl": "dataset/stl/part_0055.stl",
+        "thumbnail": "dataset/thumbnails/part_0055.png"
+      },
+      "volume": 20381.823686
+    },
+    {
+      "width": 74.765,
+      "height": 63.713,
+      "thickness": 7.137,
+      "hole_diameter": 12.487,
+      "hole_spacing": 34.56,
+      "fillet_radius": 1.605,
+      "family": "mechanical_bracket",
+      "id": "part_0056",
+      "artifacts": {
+        "step": "dataset/step/part_0056.step",
+        "stl": "dataset/stl/part_0056.stl",
+        "thumbnail": "dataset/thumbnails/part_0056.png"
+      },
+      "volume": 31932.616946
+    },
+    {
+      "width": 86.127,
+      "height": 35.283,
+      "thickness": 11.088,
+      "hole_diameter": 4.015,
+      "hole_spacing": 56.815,
+      "fillet_radius": 2.606,
+      "family": "mechanical_bracket",
+      "id": "part_0057",
+      "artifacts": {
+        "step": "dataset/step/part_0057.step",
+        "stl": "dataset/stl/part_0057.stl",
+        "thumbnail": "dataset/thumbnails/part_0057.png"
+      },
+      "volume": 32664.94379
+    },
+    {
+      "width": 97.554,
+      "height": 64.517,
+      "thickness": 10.706,
+      "hole_diameter": 9.099,
+      "hole_spacing": 21.432,
+      "fillet_radius": 3.489,
+      "family": "mechanical_bracket",
+      "id": "part_0058",
+      "artifacts": {
+        "step": "dataset/step/part_0058.step",
+        "stl": "dataset/stl/part_0058.stl",
+        "thumbnail": "dataset/thumbnails/part_0058.png"
+      },
+      "volume": 64241.543646
+    },
+    {
+      "width": 66.416,
+      "height": 38.835,
+      "thickness": 12.48,
+      "hole_diameter": 11.107,
+      "hole_spacing": 22.483,
+      "fillet_radius": 1.847,
+      "family": "mechanical_bracket",
+      "id": "part_0059",
+      "artifacts": {
+        "step": "dataset/step/part_0059.step",
+        "stl": "dataset/stl/part_0059.stl",
+        "thumbnail": "dataset/thumbnails/part_0059.png"
+      },
+      "volume": 29434.509816
+    },
+    {
+      "width": 72.671,
+      "height": 44.144,
+      "thickness": 6.957,
+      "hole_diameter": 5.782,
+      "hole_spacing": 32.706,
+      "fillet_radius": 3.113,
+      "family": "mechanical_bracket",
+      "id": "part_0060",
+      "artifacts": {
+        "step": "dataset/step/part_0060.step",
+        "stl": "dataset/stl/part_0060.stl",
+        "thumbnail": "dataset/thumbnails/part_0060.png"
+      },
+      "volume": 20963.424188
+    },
+    {
+      "width": 94.185,
+      "height": 74.168,
+      "thickness": 10.155,
+      "hole_diameter": 8.213,
+      "hole_spacing": 44.116,
+      "fillet_radius": 0.502,
+      "family": "mechanical_bracket",
+      "id": "part_0061",
+      "artifacts": {
+        "step": "dataset/step/part_0061.step",
+        "stl": "dataset/stl/part_0061.stl",
+        "thumbnail": "dataset/thumbnails/part_0061.png"
+      },
+      "volume": 69823.46138
+    },
+    {
+      "width": 62.953,
+      "height": 45.793,
+      "thickness": 9.8,
+      "hole_diameter": 12.954,
+      "hole_spacing": 25.346,
+      "fillet_radius": 2.357,
+      "family": "mechanical_bracket",
+      "id": "part_0062",
+      "artifacts": {
+        "step": "dataset/step/part_0062.step",
+        "stl": "dataset/stl/part_0062.stl",
+        "thumbnail": "dataset/thumbnails/part_0062.png"
+      },
+      "volume": 25120.540979
+    },
+    {
+      "width": 57.096,
+      "height": 48.391,
+      "thickness": 13.012,
+      "hole_diameter": 9.999,
+      "hole_spacing": 18.522,
+      "fillet_radius": 0.882,
+      "family": "mechanical_bracket",
+      "id": "part_0063",
+      "artifacts": {
+        "step": "dataset/step/part_0063.step",
+        "stl": "dataset/stl/part_0063.stl",
+        "thumbnail": "dataset/thumbnails/part_0063.png"
+      },
+      "volume": 33829.554879
+    },
+    {
+      "width": 81.236,
+      "height": 57.976,
+      "thickness": 7.352,
+      "hole_diameter": 15.458,
+      "hole_spacing": 44.202,
+      "fillet_radius": 2.502,
+      "family": "mechanical_bracket",
+      "id": "part_0064",
+      "artifacts": {
+        "step": "dataset/step/part_0064.step",
+        "stl": "dataset/stl/part_0064.stl",
+        "thumbnail": "dataset/thumbnails/part_0064.png"
+      },
+      "volume": 31099.880777
+    },
+    {
+      "width": 57.971,
+      "height": 31.948,
+      "thickness": 4.244,
+      "hole_diameter": 7.428,
+      "hole_spacing": 27.761,
+      "fillet_radius": 1.708,
+      "family": "mechanical_bracket",
+      "id": "part_0065",
+      "artifacts": {
+        "step": "dataset/step/part_0065.step",
+        "stl": "dataset/stl/part_0065.stl",
+        "thumbnail": "dataset/thumbnails/part_0065.png"
+      },
+      "volume": 7263.178849
+    },
+    {
+      "width": 45.826,
+      "height": 44.866,
+      "thickness": 10.298,
+      "hole_diameter": 4.897,
+      "hole_spacing": 19.625,
+      "fillet_radius": 2.699,
+      "family": "mechanical_bracket",
+      "id": "part_0066",
+      "artifacts": {
+        "step": "dataset/step/part_0066.step",
+        "stl": "dataset/stl/part_0066.stl",
+        "thumbnail": "dataset/thumbnails/part_0066.png"
+      },
+      "volume": 20179.902858
+    },
+    {
+      "width": 59.519,
+      "height": 59.363,
+      "thickness": 4.055,
+      "hole_diameter": 14.514,
+      "hole_spacing": 30.593,
+      "fillet_radius": 0.642,
+      "family": "mechanical_bracket",
+      "id": "part_0067",
+      "artifacts": {
+        "step": "dataset/step/part_0067.step",
+        "stl": "dataset/stl/part_0067.stl",
+        "thumbnail": "dataset/thumbnails/part_0067.png"
+      },
+      "volume": 12942.300432
+    },
+    {
+      "width": 81.437,
+      "height": 23.013,
+      "thickness": 6.492,
+      "hole_diameter": 9.115,
+      "hole_spacing": 36.869,
+      "fillet_radius": 2.405,
+      "family": "mechanical_bracket",
+      "id": "part_0068",
+      "artifacts": {
+        "step": "dataset/step/part_0068.step",
+        "stl": "dataset/stl/part_0068.stl",
+        "thumbnail": "dataset/thumbnails/part_0068.png"
+      },
+      "volume": 10787.266742
+    },
+    {
+      "width": 93.406,
+      "height": 79.274,
+      "thickness": 9.955,
+      "hole_diameter": 17.301,
+      "hole_spacing": 52.842,
+      "fillet_radius": 3.12,
+      "family": "mechanical_bracket",
+      "id": "part_0069",
+      "artifacts": {
+        "step": "dataset/step/part_0069.step",
+        "stl": "dataset/stl/part_0069.stl",
+        "thumbnail": "dataset/thumbnails/part_0069.png"
+      },
+      "volume": 67547.402152
+    },
+    {
+      "width": 97.542,
+      "height": 50.287,
+      "thickness": 12.306,
+      "hole_diameter": 11.67,
+      "hole_spacing": 56.985,
+      "fillet_radius": 3.846,
+      "family": "mechanical_bracket",
+      "id": "part_0070",
+      "artifacts": {
+        "step": "dataset/step/part_0070.step",
+        "stl": "dataset/stl/part_0070.stl",
+        "thumbnail": "dataset/thumbnails/part_0070.png"
+      },
+      "volume": 55772.434889
+    },
+    {
+      "width": 77.974,
+      "height": 35.551,
+      "thickness": 6.472,
+      "hole_diameter": 12.927,
+      "hole_spacing": 44.801,
+      "fillet_radius": 1.822,
+      "family": "mechanical_bracket",
+      "id": "part_0071",
+      "artifacts": {
+        "step": "dataset/step/part_0071.step",
+        "stl": "dataset/stl/part_0071.stl",
+        "thumbnail": "dataset/thumbnails/part_0071.png"
+      },
+      "volume": 15908.037805
+    },
+    {
+      "width": 90.14,
+      "height": 36.476,
+      "thickness": 4.775,
+      "hole_diameter": 8.0,
+      "hole_spacing": 32.167,
+      "fillet_radius": 1.039,
+      "family": "mechanical_bracket",
+      "id": "part_0072",
+      "artifacts": {
+        "step": "dataset/step/part_0072.step",
+        "stl": "dataset/stl/part_0072.stl",
+        "thumbnail": "dataset/thumbnails/part_0072.png"
+      },
+      "volume": 15099.656029
+    },
+    {
+      "width": 83.212,
+      "height": 28.302,
+      "thickness": 6.313,
+      "hole_diameter": 12.103,
+      "hole_spacing": 47.216,
+      "fillet_radius": 0.658,
+      "family": "mechanical_bracket",
+      "id": "part_0073",
+      "artifacts": {
+        "step": "dataset/step/part_0073.step",
+        "stl": "dataset/stl/part_0073.stl",
+        "thumbnail": "dataset/thumbnails/part_0073.png"
+      },
+      "volume": 13371.536228
+    },
+    {
+      "width": 72.608,
+      "height": 52.557,
+      "thickness": 8.158,
+      "hole_diameter": 6.896,
+      "hole_spacing": 31.191,
+      "fillet_radius": 3.557,
+      "family": "mechanical_bracket",
+      "id": "part_0074",
+      "artifacts": {
+        "step": "dataset/step/part_0074.step",
+        "stl": "dataset/stl/part_0074.stl",
+        "thumbnail": "dataset/thumbnails/part_0074.png"
+      },
+      "volume": 29134.291371
+    },
+    {
+      "width": 86.726,
+      "height": 61.731,
+      "thickness": 12.567,
+      "hole_diameter": 14.718,
+      "hole_spacing": 31.906,
+      "fillet_radius": 0.527,
+      "family": "mechanical_bracket",
+      "id": "part_0075",
+      "artifacts": {
+        "step": "dataset/step/part_0075.step",
+        "stl": "dataset/stl/part_0075.stl",
+        "thumbnail": "dataset/thumbnails/part_0075.png"
+      },
+      "volume": 62965.425543
+    },
+    {
+      "width": 68.141,
+      "height": 65.209,
+      "thickness": 12.534,
+      "hole_diameter": 16.906,
+      "hole_spacing": 25.434,
+      "fillet_radius": 3.864,
+      "family": "mechanical_bracket",
+      "id": "part_0076",
+      "artifacts": {
+        "step": "dataset/step/part_0076.step",
+        "stl": "dataset/stl/part_0076.stl",
+        "thumbnail": "dataset/thumbnails/part_0076.png"
+      },
+      "volume": 48274.018073
+    },
+    {
+      "width": 83.691,
+      "height": 56.195,
+      "thickness": 6.205,
+      "hole_diameter": 7.072,
+      "hole_spacing": 38.139,
+      "fillet_radius": 0.57,
+      "family": "mechanical_bracket",
+      "id": "part_0077",
+      "artifacts": {
+        "step": "dataset/step/part_0077.step",
+        "stl": "dataset/stl/part_0077.stl",
+        "thumbnail": "dataset/thumbnails/part_0077.png"
+      },
+      "volume": 28654.248377
+    },
+    {
+      "width": 66.89,
+      "height": 60.749,
+      "thickness": 8.043,
+      "hole_diameter": 6.311,
+      "hole_spacing": 30.383,
+      "fillet_radius": 0.924,
+      "family": "mechanical_bracket",
+      "id": "part_0078",
+      "artifacts": {
+        "step": "dataset/step/part_0078.step",
+        "stl": "dataset/stl/part_0078.stl",
+        "thumbnail": "dataset/thumbnails/part_0078.png"
+      },
+      "volume": 32081.159589
+    },
+    {
+      "width": 89.781,
+      "height": 21.618,
+      "thickness": 7.94,
+      "hole_diameter": 4.981,
+      "hole_spacing": 19.38,
+      "fillet_radius": 1.915,
+      "family": "mechanical_bracket",
+      "id": "part_0079",
+      "artifacts": {
+        "step": "dataset/step/part_0079.step",
+        "stl": "dataset/stl/part_0079.stl",
+        "thumbnail": "dataset/thumbnails/part_0079.png"
+      },
+      "volume": 14734.923408
+    },
+    {
+      "width": 50.856,
+      "height": 47.702,
+      "thickness": 4.503,
+      "hole_diameter": 8.332,
+      "hole_spacing": 20.651,
+      "fillet_radius": 1.007,
+      "family": "mechanical_bracket",
+      "id": "part_0080",
+      "artifacts": {
+        "step": "dataset/step/part_0080.step",
+        "stl": "dataset/stl/part_0080.stl",
+        "thumbnail": "dataset/thumbnails/part_0080.png"
+      },
+      "volume": 10344.588318
+    },
+    {
+      "width": 100.898,
+      "height": 42.748,
+      "thickness": 11.52,
+      "hole_diameter": 15.647,
+      "hole_spacing": 33.376,
+      "fillet_radius": 0.869,
+      "family": "mechanical_bracket",
+      "id": "part_0081",
+      "artifacts": {
+        "step": "dataset/step/part_0081.step",
+        "stl": "dataset/stl/part_0081.stl",
+        "thumbnail": "dataset/thumbnails/part_0081.png"
+      },
+      "volume": 45157.90292
+    },
+    {
+      "width": 67.997,
+      "height": 59.009,
+      "thickness": 11.812,
+      "hole_diameter": 13.125,
+      "hole_spacing": 28.76,
+      "fillet_radius": 4.773,
+      "family": "mechanical_bracket",
+      "id": "part_0082",
+      "artifacts": {
+        "step": "dataset/step/part_0082.step",
+        "stl": "dataset/stl/part_0082.stl",
+        "thumbnail": "dataset/thumbnails/part_0082.png"
+      },
+      "volume": 41629.544912
+    },
+    {
+      "width": 55.949,
+      "height": 21.223,
+      "thickness": 5.524,
+      "hole_diameter": 4.659,
+      "hole_spacing": 32.253,
+      "fillet_radius": 1.663,
+      "family": "mechanical_bracket",
+      "id": "part_0083",
+      "artifacts": {
+        "step": "dataset/step/part_0083.step",
+        "stl": "dataset/stl/part_0083.stl",
+        "thumbnail": "dataset/thumbnails/part_0083.png"
+      },
+      "volume": 6180.721856
+    },
+    {
+      "width": 57.437,
+      "height": 61.968,
+      "thickness": 11.669,
+      "hole_diameter": 5.518,
+      "hole_spacing": 24.425,
+      "fillet_radius": 3.866,
+      "family": "mechanical_bracket",
+      "id": "part_0084",
+      "artifacts": {
+        "step": "dataset/step/part_0084.step",
+        "stl": "dataset/stl/part_0084.stl",
+        "thumbnail": "dataset/thumbnails/part_0084.png"
+      },
+      "volume": 39370.592042
+    },
+    {
+      "width": 71.732,
+      "height": 62.901,
+      "thickness": 4.76,
+      "hole_diameter": 13.669,
+      "hole_spacing": 36.97,
+      "fillet_radius": 0.671,
+      "family": "mechanical_bracket",
+      "id": "part_0085",
+      "artifacts": {
+        "step": "dataset/step/part_0085.step",
+        "stl": "dataset/stl/part_0085.stl",
+        "thumbnail": "dataset/thumbnails/part_0085.png"
+      },
+      "volume": 20026.707165
+    },
+    {
+      "width": 101.798,
+      "height": 71.018,
+      "thickness": 10.004,
+      "hole_diameter": 5.695,
+      "hole_spacing": 75.157,
+      "fillet_radius": 3.867,
+      "family": "mechanical_bracket",
+      "id": "part_0086",
+      "artifacts": {
+        "step": "dataset/step/part_0086.step",
+        "stl": "dataset/stl/part_0086.stl",
+        "thumbnail": "dataset/thumbnails/part_0086.png"
+      },
+      "volume": 69544.860808
+    },
+    {
+      "width": 67.776,
+      "height": 45.703,
+      "thickness": 7.706,
+      "hole_diameter": 11.083,
+      "hole_spacing": 26.658,
+      "fillet_radius": 3.179,
+      "family": "mechanical_bracket",
+      "id": "part_0087",
+      "artifacts": {
+        "step": "dataset/step/part_0087.step",
+        "stl": "dataset/stl/part_0087.stl",
+        "thumbnail": "dataset/thumbnails/part_0087.png"
+      },
+      "volume": 21374.743766
+    },
+    {
+      "width": 90.847,
+      "height": 69.722,
+      "thickness": 11.073,
+      "hole_diameter": 10.097,
+      "hole_spacing": 47.821,
+      "fillet_radius": 4.845,
+      "family": "mechanical_bracket",
+      "id": "part_0088",
+      "artifacts": {
+        "step": "dataset/step/part_0088.step",
+        "stl": "dataset/stl/part_0088.stl",
+        "thumbnail": "dataset/thumbnails/part_0088.png"
+      },
+      "volume": 65057.194455
+    },
+    {
+      "width": 61.607,
+      "height": 68.492,
+      "thickness": 9.382,
+      "hole_diameter": 10.489,
+      "hole_spacing": 24.528,
+      "fillet_radius": 3.417,
+      "family": "mechanical_bracket",
+      "id": "part_0089",
+      "artifacts": {
+        "step": "dataset/step/part_0089.step",
+        "stl": "dataset/stl/part_0089.stl",
+        "thumbnail": "dataset/thumbnails/part_0089.png"
+      },
+      "volume": 36622.245776
+    },
+    {
+      "width": 61.472,
+      "height": 71.103,
+      "thickness": 12.307,
+      "hole_diameter": 4.904,
+      "hole_spacing": 30.302,
+      "fillet_radius": 1.597,
+      "family": "mechanical_bracket",
+      "id": "part_0090",
+      "artifacts": {
+        "step": "dataset/step/part_0090.step",
+        "stl": "dataset/stl/part_0090.stl",
+        "thumbnail": "dataset/thumbnails/part_0090.png"
+      },
+      "volume": 53015.323997
+    },
+    {
+      "width": 77.177,
+      "height": 56.62,
+      "thickness": 7.79,
+      "hole_diameter": 4.402,
+      "hole_spacing": 51.353,
+      "fillet_radius": 1.081,
+      "family": "mechanical_bracket",
+      "id": "part_0091",
+      "artifacts": {
+        "step": "dataset/step/part_0091.step",
+        "stl": "dataset/stl/part_0091.stl",
+        "thumbnail": "dataset/thumbnails/part_0091.png"
+      },
+      "volume": 33662.995467
+    },
+    {
+      "width": 56.97,
+      "height": 67.87,
+      "thickness": 7.403,
+      "hole_diameter": 15.516,
+      "hole_spacing": 25.711,
+      "fillet_radius": 1.329,
+      "family": "mechanical_bracket",
+      "id": "part_0092",
+      "artifacts": {
+        "step": "dataset/step/part_0092.step",
+        "stl": "dataset/stl/part_0092.stl",
+        "thumbnail": "dataset/thumbnails/part_0092.png"
+      },
+      "volume": 25627.1982
+    },
+    {
+      "width": 40.812,
+      "height": 76.884,
+      "thickness": 4.856,
+      "hole_diameter": 8.613,
+      "hole_spacing": 19.075,
+      "fillet_radius": 1.81,
+      "family": "mechanical_bracket",
+      "id": "part_0093",
+      "artifacts": {
+        "step": "dataset/step/part_0093.step",
+        "stl": "dataset/stl/part_0093.stl",
+        "thumbnail": "dataset/thumbnails/part_0093.png"
+      },
+      "volume": 14334.54643
+    },
+    {
+      "width": 95.249,
+      "height": 58.754,
+      "thickness": 8.908,
+      "hole_diameter": 15.101,
+      "hole_spacing": 26.752,
+      "fillet_radius": 1.332,
+      "family": "mechanical_bracket",
+      "id": "part_0094",
+      "artifacts": {
+        "step": "dataset/step/part_0094.step",
+        "stl": "dataset/stl/part_0094.stl",
+        "thumbnail": "dataset/thumbnails/part_0094.png"
+      },
+      "volume": 46415.644648
+    },
+    {
+      "width": 95.343,
+      "height": 38.372,
+      "thickness": 9.816,
+      "hole_diameter": 10.626,
+      "hole_spacing": 43.293,
+      "fillet_radius": 2.29,
+      "family": "mechanical_bracket",
+      "id": "part_0095",
+      "artifacts": {
+        "step": "dataset/step/part_0095.step",
+        "stl": "dataset/stl/part_0095.stl",
+        "thumbnail": "dataset/thumbnails/part_0095.png"
+      },
+      "volume": 33540.83803
+    },
+    {
+      "width": 99.675,
+      "height": 39.847,
+      "thickness": 11.029,
+      "hole_diameter": 7.736,
+      "hole_spacing": 31.043,
+      "fillet_radius": 1.041,
+      "family": "mechanical_bracket",
+      "id": "part_0096",
+      "artifacts": {
+        "step": "dataset/step/part_0096.step",
+        "stl": "dataset/stl/part_0096.stl",
+        "thumbnail": "dataset/thumbnails/part_0096.png"
+      },
+      "volume": 42629.104451
+    },
+    {
+      "width": 55.407,
+      "height": 27.173,
+      "thickness": 9.359,
+      "hole_diameter": 7.396,
+      "hole_spacing": 20.091,
+      "fillet_radius": 1.127,
+      "family": "mechanical_bracket",
+      "id": "part_0097",
+      "artifacts": {
+        "step": "dataset/step/part_0097.step",
+        "stl": "dataset/stl/part_0097.stl",
+        "thumbnail": "dataset/thumbnails/part_0097.png"
+      },
+      "volume": 13188.186719
+    },
+    {
+      "width": 78.736,
+      "height": 63.475,
+      "thickness": 13.766,
+      "hole_diameter": 11.345,
+      "hole_spacing": 25.15,
+      "fillet_radius": 0.952,
+      "family": "mechanical_bracket",
+      "id": "part_0098",
+      "artifacts": {
+        "step": "dataset/step/part_0098.step",
+        "stl": "dataset/stl/part_0098.stl",
+        "thumbnail": "dataset/thumbnails/part_0098.png"
+      },
+      "volume": 65895.927412
+    },
+    {
+      "width": 55.529,
+      "height": 33.649,
+      "thickness": 5.794,
+      "hole_diameter": 4.195,
+      "hole_spacing": 29.396,
+      "fillet_radius": 1.103,
+      "family": "mechanical_bracket",
+      "id": "part_0099",
+      "artifacts": {
+        "step": "dataset/step/part_0099.step",
+        "stl": "dataset/stl/part_0099.stl",
+        "thumbnail": "dataset/thumbnails/part_0099.png"
+      },
+      "volume": 10568.512359
+    }
+  ]
+}
