@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "freecad-mechanical-dataset"
+version = "0.1.0"
+description = "Parametric FreeCAD dataset generator for mechanical brackets."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Codex" }
+]
+
+[project.scripts]
+freecad-dataset = "generator.generate_parts:main"
+
+[tool.setuptools]
+packages = ["generator"]
