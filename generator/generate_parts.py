@@ -134,5 +134,12 @@ def main(argv: list[str] | None = None) -> int:
     return 0
 
 
+def _is_freecad_script_entry() -> bool:
+    return len(sys.argv) > 1 and Path(sys.argv[1]).name == Path(__file__).name
+
+
 if __name__ == "__main__":
     raise SystemExit(main())
+
+if _is_freecad_script_entry():
+    raise SystemExit(main(sys.argv[2:]))
